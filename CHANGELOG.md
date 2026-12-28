@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 — 2026-12-28
+
+- sigstore timestamp-server v2.2.0 → v2.2.2 (automatic upstream update).
+
 ## 1.2.0 — 2026-11-12
 
 ### Added
